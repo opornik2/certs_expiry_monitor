@@ -1,0 +1,14 @@
+# /lib/systemd/system/certs_exp_monitor.service
+[Unit]
+Description=execute Certificates Expiry Monitor script
+
+[Service]
+User=ubuntu
+Group=ubuntu
+Type=simple
+ExecStart=/home/ubuntu/certificates/expiry_monitor/certs_exp_monitor.sh
+StandardOutput=null
+
+[Install]
+WantedBy=multi-user.target
+
